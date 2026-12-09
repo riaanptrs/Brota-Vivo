@@ -1,5 +1,5 @@
-:HL["/Brota-Vivo/_next/static/chunks/0sx9tnuk_8keb.css","style"]
+:HL["/Brota-Vivo/_next/static/chunks/3k6h5sqrlfc7y.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"contato","h":96,"c":"$Q2"}]]
-0:{"b":"N-2kZIbLNNL2vKGJbGsLR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gjs4jqAmgo6sxeO71nVpN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
