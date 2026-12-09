@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /Brota-Vivo/
+
+Sitemap: https://riaanptrs.github.io/Brota-Vivo/sitemap.xml
